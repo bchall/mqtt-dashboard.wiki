@@ -5,7 +5,6 @@ Welcome to the mqtt-dashboard wiki!
 * RabbitMQ 3.7.x
 * rabbitmq_web_mqtt
 * Eclipse Paho JavaScript Client
-* Python (future use for historical data)
 
 ## Recipe
 
@@ -14,4 +13,8 @@ Welcome to the mqtt-dashboard wiki!
 * rabbitmq_web_mqtt
 * Eclipse Paho JavaScript Client
 * BASH
-* Python (furture use for historical data
+* Python (future use for historical data)
+
+## Install
+
+## Configure
