@@ -15,6 +15,20 @@ Welcome to the mqtt-dashboard wiki!
 * BASH
 * Python (future use for historical data)
 
-## Install
+## Installation
 
-## Configure
+## Configuration
+
+rabbitmq.conf
+listeners.tcp.default = 5672
+mqtt.default_user     = 
+mqtt.default_pass     = 
+mqtt.allow_anonymous  = true
+mqtt.vhost            = /
+mqtt.exchange         = amq.topic
+mqtt.subscription_ttl = 86400000
+mqtt.prefetch         = 10
+mqtt.listeners.ssl    = none
+mqtt.listeners.tcp.default = 1883
+mqtt.tcp_listen_options.backlog = 128
+mqtt.tcp_listen_options.nodelay = true
