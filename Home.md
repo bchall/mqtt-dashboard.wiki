@@ -21,7 +21,7 @@ Welcome to the mqtt-dashboard wiki!
 
 ## Configuration
 
-rabbitmq.conf
+**rabbitmq.conf**
 
 listeners.tcp.default = 5672
 
